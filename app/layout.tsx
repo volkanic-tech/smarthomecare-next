@@ -26,6 +26,9 @@ export const metadata: Metadata = {
     shortcut: "/icon.png",
     apple: "/icon.png",
   },
+  verification: {
+    google: "JApVWt2-E6Z6aqenTgGcfF0ywsDS9GAm6YkpKtw-WQY",
+  },
 };
 
 export default function RootLayout({
