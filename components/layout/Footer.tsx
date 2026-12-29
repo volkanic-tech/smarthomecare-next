@@ -3,9 +3,6 @@ import Image from "next/image";
 import Logo from "../../public/Logo.png";
 import {
   Facebook,
-  Instagram,
-  Twitter,
-  Linkedin,
   Mail,
   Phone,
   MapPin,
@@ -283,7 +280,7 @@ export default function Footer() {
                   href="/terms"
                   className="text-gray-600 hover:text-[#0a9fe1] transition-colors"
                 >
-                  Terms of Service
+                  Terms &amp; Conditions
                 </Link>
                 <Link
                   href="/sitemap"

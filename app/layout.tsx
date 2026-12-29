@@ -15,9 +15,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://smartcareservices.com.au"),
   title: "Smart Home Care Services - Empowering Independence, Enriching Lives",
   description:
     "Compassionate, tailored aged care and Home Care Package (HCP) support across Tasmania. In partnership with Trilogy Care.",
+  alternates: {
+    canonical: "/",
+  },
   icons: {
     icon: [
       { url: "/icon.png", type: "image/png" },

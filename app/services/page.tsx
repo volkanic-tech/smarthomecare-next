@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import {
   Shield,
   UserCheck,
@@ -13,6 +14,15 @@ import {
   ArrowUpRight,
   Phone,
 } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "Our Services | Smart Home Care Services",
+  description:
+    "Explore our nine tailored in-home aged care services across Tasmania including personal care, home cleaning, transport, meal preparation, and companionship.",
+  alternates: {
+    canonical: "/services",
+  },
+};
 
 interface Service {
   id: string;
