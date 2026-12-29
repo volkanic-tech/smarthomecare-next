@@ -120,6 +120,8 @@ export default function Footer() {
                     <a
                       key={index}
                       href={social.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       aria-label={social.label}
                       className="w-10 h-10 rounded-full bg-white border border-gray-200 flex items-center justify-center text-gray-600 hover:text-white hover:bg-gradient-to-r hover:from-[#0a9fe1] hover:to-[#f370ae] hover:border-transparent transition-all hover:scale-110"
                     >
@@ -281,12 +283,6 @@ export default function Footer() {
                   className="text-gray-600 hover:text-[#0a9fe1] transition-colors"
                 >
                   Terms &amp; Conditions
-                </Link>
-                <Link
-                  href="/sitemap"
-                  className="text-gray-600 hover:text-[#0a9fe1] transition-colors"
-                >
-                  Sitemap
                 </Link>
               </div>
             </div>

@@ -80,10 +80,10 @@ export default function AboutPage() {
               </p>
 
               <p className="text-lg text-[#f370ae] leading-relaxed font-semibold italic">
-                "To enrich the lives of older Australians by delivering
+                &ldquo;To enrich the lives of older Australians by delivering
                 compassionate, personalised, and professional home care that
                 promotes independence, dignity, wellbeing, and meaningful
-                connections."
+                connections.&rdquo;
               </p>
 
               {/* Our Commitment */}
@@ -93,7 +93,7 @@ export default function AboutPage() {
                 </h3>
                 <p className="text-gray-700">
                   Every visit is delivered with compassion, professionalism, and
-                  respect. We don't just provide care—we build meaningful
+                  respect. We don&apos;t just provide care—we build meaningful
                   relationships that promote independence, improve wellbeing,
                   and give families complete peace of mind.
                 </p>
@@ -250,9 +250,8 @@ export default function AboutPage() {
       <section className="py-24 px-4 bg-[#f6f6f6]">
         <div className="container mx-auto max-w-6xl">
           <div className="relative overflow-hidden rounded-[2.5rem] bg-gradient-to-br from-[#0a9fe1] via-[#0a9fe1] to-[#f370ae] text-white shadow-2xl">
-            {/* Decorative pattern */}
-            <div className="absolute inset-0 bg-[url('/pattern.svg')] opacity-10" />
-            <div className="absolute -top-24 -right-24 w-72 h-72 bg-white/10 rounded-full blur-3xl" />
+            {/* Decorative ambient glow */}
+            <div className="absolute -top-24 -right-24 w-72 h-72 bg-white/10 rounded-full blur-3xl pointer-events-none" />
 
             <div className="relative z-10 grid grid-cols-1 lg:grid-cols-[1.3fr_1fr] gap-12 items-center px-8 py-16 md:px-16 md:py-20">
               {/* Left: Message */}
@@ -264,8 +263,8 @@ export default function AboutPage() {
                   Join Our Care Family
                 </h2>
                 <p className="text-lg mb-8 opacity-90 max-w-md mx-auto lg:mx-0">
-                  Reach out today and let's talk about the right support for you
-                  or your loved one.
+                  Reach out today and let&apos;s talk about the right support
+                  for you or your loved one.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
                   <Link

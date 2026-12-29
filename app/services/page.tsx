@@ -1,14 +1,7 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import {
-  Shield,
-  UserCheck,
-  Car,
-  Leaf,
-  Sparkles,
   Heart,
-  Shirt,
-  Utensils,
-  ShoppingBag,
   CheckCircle,
   ArrowRight,
   ArrowUpRight,
@@ -75,7 +68,7 @@ export default function ServicesPage() {
     {
       id: "garden",
       image:
-        "https://images.unsplash.com/photo-1601001815894-4bb6c81416d7?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D?auto=compress&cs=tinysrgb&h=650&w=940",
+        "https://images.unsplash.com/photo-1601001815894-4bb6c81416d7?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       title: "Garden Sanctuary & Outdoor Living Care",
       tagline: "Enjoy the beauty of your garden without the strain.",
       description:
@@ -87,7 +80,7 @@ export default function ServicesPage() {
     {
       id: "cleaning",
       image:
-        "https://the-clean-home.com/wp-content/uploads/2025/08/male-housekeeper.jpg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "https://the-clean-home.com/wp-content/uploads/2025/08/male-housekeeper.jpg",
       title: "Gentle Home Cleaning & Domestic Housekeeping",
       tagline: "A fresh, clean home for your comfort and health.",
       description:
@@ -99,7 +92,7 @@ export default function ServicesPage() {
     {
       id: "companionship",
       image:
-        "https://plus.unsplash.com/premium_photo-1663100660770-ee436c2e033a?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDF8fHxlbnwwfHx8fHw%3D?auto=compress&cs=tinysrgb&h=650&w=940",
+        "https://plus.unsplash.com/premium_photo-1663100660770-ee436c2e033a?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDF8fHxlbnwwfHx8fHw%3D",
       title: "Meaningful Social Connection & Heartfelt Companionship",
       tagline: "Because a good chat can brighten the whole day.",
       description:
@@ -223,7 +216,7 @@ export default function ServicesPage() {
               return (
                 <a
                   key={service.id}
-                  href={`#${service.id}-details`}
+                  href={`#${service.id}`}
                   className={`group relative flex flex-col bg-white rounded-[28px] shadow-sm ring-1 ring-gray-100 ${a.ring} hover:ring-2 hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 overflow-hidden`}
                 >
                   {/* Image Header */}
@@ -299,7 +292,7 @@ export default function ServicesPage() {
               return (
                 <article
                   key={service.id}
-                  id={`${service.id}-details`}
+                  id={service.id}
                   className="scroll-mt-24"
                 >
                   {/* Row wrapper */}
@@ -438,13 +431,13 @@ export default function ServicesPage() {
 
             {/* Action buttons */}
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
-              <a
+              <Link
                 href="/contact"
                 className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white text-[#0a9fe1] rounded-full font-bold text-lg hover:scale-105 transition-all shadow-2xl"
               >
                 Book a Free Consultation
                 <ArrowRight size={20} />
-              </a>
+              </Link>
               <a
                 href="tel:0403103555"
                 className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white/10 backdrop-blur-md text-white rounded-full font-bold text-lg border-2 border-white/40 hover:bg-white/20 transition-all"

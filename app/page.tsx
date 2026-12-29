@@ -1,44 +1,24 @@
-"use client";
-
+import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { useState, useEffect } from "react";
 import {
   ArrowRight,
   CheckCircle,
-  Star,
-  Sparkles,
-  Clock,
-  Shield,
   Award,
-  Users,
-  Calendar,
   Phone,
-  TrendingUp,
-  Zap,
   Heart,
-  Car,
-  Leaf,
-  Shirt,
-  Utensils,
-  ShoppingBag,
   MapPin,
-  HandHeart,
   Users2,
-  UserCheck,
-  CheckCircle2,
   ShieldCheck,
 } from "lucide-react";
 
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/",
+  },
+};
+
 export default function Home() {
-  const [scrollY, setScrollY] = useState(0);
-
-  useEffect(() => {
-    const handleScroll = () => setScrollY(window.scrollY);
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
-
   return (
     <div className="min-h-screen overflow-hidden">
       {/* Hero Section */}
@@ -195,25 +175,10 @@ export default function Home() {
 
               <p className="text-gray-600 text-lg mb-10 leading-relaxed max-w-2xl">
                 Are high management fees eating into your care hours? Through
-                our strategic partnership with <strong>Trilogy Care </strong>
-                Australia's leading HCP management provider, we help you stretch
-                your funding further.
+                our strategic partnership with <strong>Trilogy Care</strong>,
+                Australia&apos;s leading HCP management provider, we help you
+                stretch your funding further.
               </p>
-
-              {/* Clean Feature Highlights */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-10">
-                {[].map((item, idx) => (
-                  <div
-                    key={idx}
-                    className="flex items-center gap-3 text-gray-700 font-medium"
-                  >
-                    <div className="bg-[#0a9fe1]/10 rounded-full p-1.5 shrink-0">
-                      <CheckCircle size={18} className="text-[#0a9fe1]" />
-                    </div>
-                    <span>{item}</span>
-                  </div>
-                ))}
-              </div>
 
               <Link
                 href="/home-care-packages"
@@ -233,43 +198,13 @@ export default function Home() {
 
                 {/* Trilogy Care Logo Container */}
                 <div className="w-full flex items-center justify-center min-h-[100px] mb-8 bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
-                  <img
-                    src="https://trilogycare.com.au/_next/static/media/202509_Tc_Logo_01.823a9381.svg"
+                  <Image
+                    src="/Trilogy Care-Logo.png"
                     alt="Trilogy Care Logo"
+                    width={220}
+                    height={100}
                     className="w-full max-w-[220px] h-auto object-contain"
-                    onError={(e) => {
-                      e.currentTarget.style.display = "none";
-                      const fallback = e.currentTarget
-                        .nextElementSibling as HTMLElement | null;
-                      if (fallback) fallback.style.display = "flex";
-                    }}
                   />
-                  {/* Inline SVG Fallback */}
-                  <div className="hidden items-center justify-center gap-3">
-                    <svg
-                      width="40"
-                      height="40"
-                      viewBox="0 0 100 100"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path
-                        d="M50 15 C58 25 58 35 50 45 C42 35 42 25 50 15 Z"
-                        fill="#F05252"
-                      />
-                      <path
-                        d="M15 50 C25 42 35 42 45 50 C35 58 25 58 15 50 Z"
-                        fill="#F5B041"
-                      />
-                      <path
-                        d="M50 85 C42 75 42 65 50 55 C58 65 58 75 50 85 Z"
-                        fill="#36B3A8"
-                      />
-                    </svg>
-                    <span className="text-[#2B4C7E] font-extrabold text-xl tracking-tight">
-                      Trilogy Care
-                    </span>
-                  </div>
                 </div>
 
                 {/* Trust Badge */}
@@ -361,6 +296,7 @@ export default function Home() {
                     <img
                       src={service.image}
                       alt={service.title}
+                      loading="lazy"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                   </div>
@@ -396,7 +332,7 @@ export default function Home() {
 
             <p className="text-lg md:text-xl text-gray-700 leading-relaxed max-w-3xl mx-auto relative z-10">
               Every visit is delivered with compassion, professionalism, and
-              respect. We don't just provide care, we build meaningful
+              respect. We don&apos;t just provide care, we build meaningful
               relationships that promote independence, improve wellbeing, and
               bring peace of mind to families knowing their loved ones are in
               safe, caring hands.
@@ -492,8 +428,8 @@ export default function Home() {
           </h2>
 
           <p className="text-lg md:text-xl text-white/90 mb-12 max-w-2xl mx-auto leading-relaxed">
-            Let's discuss how we can support your unique needs and help you or
-            your loved ones maintain independence at home.
+            Let&apos;s discuss how we can support your unique needs and help you
+            or your loved ones maintain independence at home.
           </p>
 
           <div className="flex justify-center">

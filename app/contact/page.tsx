@@ -182,10 +182,14 @@ export default function ContactPage() {
                     <div className="space-y-6">
                       <div className="grid md:grid-cols-2 gap-6">
                         <div>
-                          <label className="block text-sm font-semibold text-[#0a9fe1] mb-2">
+                          <label
+                            htmlFor="contact-name"
+                            className="block text-sm font-semibold text-[#0a9fe1] mb-2"
+                          >
                             Your Name *
                           </label>
                           <input
+                            id="contact-name"
                             type="text"
                             name="name"
                             required
@@ -196,10 +200,14 @@ export default function ContactPage() {
                           />
                         </div>
                         <div>
-                          <label className="block text-sm font-semibold text-[#0a9fe1] mb-2">
+                          <label
+                            htmlFor="contact-email"
+                            className="block text-sm font-semibold text-[#0a9fe1] mb-2"
+                          >
                             Email Address *
                           </label>
                           <input
+                            id="contact-email"
                             type="email"
                             name="email"
                             required
@@ -212,10 +220,14 @@ export default function ContactPage() {
                       </div>
 
                       <div>
-                        <label className="block text-sm font-semibold text-[#0a9fe1] mb-2">
+                        <label
+                          htmlFor="contact-phone"
+                          className="block text-sm font-semibold text-[#0a9fe1] mb-2"
+                        >
                           Phone Number
                         </label>
                         <input
+                          id="contact-phone"
                           type="tel"
                           name="phone"
                           value={formData.phone}
@@ -226,10 +238,14 @@ export default function ContactPage() {
                       </div>
 
                       <div>
-                        <label className="block text-sm font-semibold text-[#0a9fe1] mb-2">
+                        <label
+                          htmlFor="contact-subject"
+                          className="block text-sm font-semibold text-[#0a9fe1] mb-2"
+                        >
                           Topic of Enquiry *
                         </label>
                         <select
+                          id="contact-subject"
                           name="subject"
                           required
                           value={formData.subject}
@@ -256,10 +272,14 @@ export default function ContactPage() {
                       </div>
 
                       <div>
-                        <label className="block text-sm font-semibold text-[#0a9fe1] mb-2">
+                        <label
+                          htmlFor="contact-message"
+                          className="block text-sm font-semibold text-[#0a9fe1] mb-2"
+                        >
                           Message *
                         </label>
                         <textarea
+                          id="contact-message"
                           name="message"
                           required
                           value={formData.message}
@@ -390,6 +410,7 @@ export default function ContactPage() {
                 <img
                   src="/Contact Us/image01.jpeg"
                   alt="Smart Home Care Diverse Team"
+                  loading="lazy"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
@@ -520,6 +541,7 @@ export default function ContactPage() {
           <div className="bg-white rounded-3xl shadow-xl overflow-hidden border border-gray-200/60">
             <div className="h-[400px] md:h-[460px] w-full relative">
               <iframe
+                title="Smart Home Care Services Tasmania Location Map"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1525049.805566373!2d145.41901306352033!3d-42.00227183652875!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xaa6e205ab04c44f9%3A0x67399fcb6bb2fb8b!2sTasmania!5e0!3m2!1sen!2sau!4v1700000000000!5m2!1sen!2sau"
                 width="100%"
                 height="100%"

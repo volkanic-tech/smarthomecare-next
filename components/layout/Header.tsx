@@ -68,9 +68,9 @@ export default function Header() {
               <div className="absolute -inset-1 bg-gradient-to-br from-[#0a9fe1] to-[#f370ae] rounded-xl opacity-0 group-hover:opacity-20 blur transition-opacity"></div>
             </div>
             <div className="hidden sm:block whitespace-nowrap">
-              <h1 className="text-base xl:text-lg font-bold bg-[#0a9fe1] bg-clip-text text-transparent leading-tight">
+              <span className="block text-base xl:text-lg font-bold bg-[#0a9fe1] bg-clip-text text-transparent leading-tight">
                 Smart Home Care
-              </h1>
+              </span>
               <p className="text-[11px] xl:text-xs text-gray-500 font-medium hidden md:block">
                 Empowering Independence, Enriching Lives
               </p>

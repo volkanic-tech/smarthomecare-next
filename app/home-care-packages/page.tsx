@@ -156,13 +156,13 @@ export default function HomeCarePackagesPage() {
                       <ShieldCheck className="text-[#0a9fe1]" size={24} />
                     </div>
                     <div>
-                      <h4 className="text-xl font-bold text-[#0a9fe1] mb-1">
+                      <h3 className="text-xl font-bold text-[#0a9fe1] mb-1">
                         Low Management Fees
-                      </h4>
+                      </h3>
                       <p className="text-gray-600">
                         Traditional providers often charge high administrative
-                        fees. Trilogy Care's flat-fee structure means more of
-                        your funding goes directly to your care.
+                        fees. Trilogy Care&apos;s flat-fee structure means more
+                        of your funding goes directly to your care.
                       </p>
                     </div>
                   </div>
@@ -171,9 +171,9 @@ export default function HomeCarePackagesPage() {
                       <HeartHandshake className="text-[#f370ae]" size={24} />
                     </div>
                     <div>
-                      <h4 className="text-xl font-bold text-[#f370ae] mb-1">
+                      <h3 className="text-xl font-bold text-[#f370ae] mb-1">
                         Direct Local Support
-                      </h4>
+                      </h3>
                       <p className="text-gray-600">
                         You get the financial efficiency of Trilogy Care
                         combined with the warm, local, on-the-ground support of
@@ -186,9 +186,9 @@ export default function HomeCarePackagesPage() {
                       <ListChecks className="text-[#0a9fe1]" size={24} />
                     </div>
                     <div>
-                      <h4 className="text-xl font-bold text-[#0a9fe1] mb-1">
+                      <h3 className="text-xl font-bold text-[#0a9fe1] mb-1">
                         Maximum Hours of Care
-                      </h4>
+                      </h3>
                       <p className="text-gray-600">
                         By reducing overheads, you unlock significantly more
                         hours of our premium in-home care services every
@@ -242,9 +242,9 @@ export default function HomeCarePackagesPage() {
 
                     {/* Partnership Highlight Box */}
                     <div className="bg-white/80 backdrop-blur-xs rounded-2xl p-6 border border-gray-100 shadow-sm w-full mb-8">
-                      <h4 className="text-xl font-bold text-gray-800 mb-2">
-                        Complete Control & Compassionate Care
-                      </h4>
+                      <h3 className="text-xl font-bold text-gray-800 mb-2">
+                        Complete Control &amp; Compassionate Care
+                      </h3>
                       <p className="text-gray-600 text-sm leading-relaxed">
                         Enjoy the freedom of Trilogy Care&apos;s low flat fees
                         paired with trusted, hands-on support from our local

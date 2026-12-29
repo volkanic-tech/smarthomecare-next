@@ -148,9 +148,9 @@ export default function AreasPage() {
                       <MapPin size={20} />
                     </div>
                     <div>
-                      <h4 className="font-bold text-[#0a9fe1] text-lg">
+                      <h3 className="font-bold text-[#0a9fe1] text-lg">
                         North-West Coast
-                      </h4>
+                      </h3>
                       <p className="text-xs text-gray-500">
                         Devonport, Burnie &amp; Mersey Valley
                       </p>
@@ -164,9 +164,9 @@ export default function AreasPage() {
                       <MapPin size={20} />
                     </div>
                     <div>
-                      <h4 className="font-bold text-[#f370ae] text-lg">
+                      <h3 className="font-bold text-[#f370ae] text-lg">
                         Northern Region
-                      </h4>
+                      </h3>
                       <p className="text-xs text-gray-500">
                         Launceston &amp; Tamar Valley
                       </p>
@@ -180,9 +180,9 @@ export default function AreasPage() {
                       <MapPin size={20} />
                     </div>
                     <div>
-                      <h4 className="font-bold text-[#0a9fe1] text-lg">
+                      <h3 className="font-bold text-[#0a9fe1] text-lg">
                         Southern Region
-                      </h4>
+                      </h3>
                       <p className="text-xs text-gray-500">
                         Greater Hobart &amp; Surrounding Suburbs
                       </p>
@@ -268,6 +268,7 @@ export default function AreasPage() {
                       <img
                         src={reg.image}
                         alt={reg.region}
+                        loading="lazy"
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
@@ -343,6 +344,7 @@ export default function AreasPage() {
                 <img
                   src="https://images.pexels.com/photos/7551675/pexels-photo-7551675.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
                   alt="Friendly Tasmanian Care Support"
+                  loading="lazy"
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-black/40 via-transparent to-transparent" />
