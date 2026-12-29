@@ -265,26 +265,29 @@ export default function Footer() {
           </div>
 
           {/* Bottom Bar */}
-          <div className="pt-8 border-t border-gray-200">
-            <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-              <p className="text-sm text-gray-600">
+          <div className="pt-8 border-t border-gray-200/80">
+            <div className="flex flex-col-reverse md:flex-row justify-between items-center gap-4 text-center md:text-left">
+              <p className="whitespace-nowrap text-[clamp(10px,2.9vw,14px)] md:text-sm text-gray-500 font-medium tracking-tight sm:tracking-normal">
                 &copy; {new Date().getFullYear()} Smart Home Care Services. All
                 rights reserved.
               </p>
-              <div className="flex flex-wrap justify-center gap-6 text-sm">
+              <nav
+                aria-label="Legal"
+                className="flex items-center justify-center gap-2 sm:gap-3"
+              >
                 <Link
                   href="/privacy"
-                  className="text-gray-600 hover:text-[#0a9fe1] transition-colors"
+                  className="whitespace-nowrap text-xs sm:text-sm font-medium text-gray-600 hover:text-[#0a9fe1] bg-white/80 hover:bg-[#0a9fe1]/5 px-3.5 py-1.5 rounded-full border border-gray-200/80 hover:border-[#0a9fe1]/30 transition-all shadow-xs"
                 >
                   Privacy Policy
                 </Link>
                 <Link
                   href="/terms"
-                  className="text-gray-600 hover:text-[#0a9fe1] transition-colors"
+                  className="whitespace-nowrap text-xs sm:text-sm font-medium text-gray-600 hover:text-[#0a9fe1] bg-white/80 hover:bg-[#0a9fe1]/5 px-3.5 py-1.5 rounded-full border border-gray-200/80 hover:border-[#0a9fe1]/30 transition-all shadow-xs"
                 >
                   Terms &amp; Conditions
                 </Link>
-              </div>
+              </nav>
             </div>
           </div>
         </div>
